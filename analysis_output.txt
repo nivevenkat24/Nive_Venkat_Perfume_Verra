@@ -1,0 +1,100 @@
+--- Insights ---
+
+Top 10 Brands by Listing Count:
+brand
+Giorgio Armani        72
+Dolce&Gabbana         62
+Yves Saint Laurent    55
+Versace               53
+Ralph Lauren          50
+Unbranded             50
+Paco Rabanne          47
+Carolina Herrera      42
+Armaf                 42
+Lancôme               37
+
+Price Statistics:
+count    2000.000000
+mean       43.187090
+std        32.619625
+min         1.990000
+25%        21.972500
+50%        34.040000
+75%        53.990000
+max       299.990000
+
+Availability Statistics:
+count    1758.000000
+mean       20.728669
+std        56.781389
+min         2.000000
+25%         5.000000
+50%        10.000000
+75%        10.000000
+max       842.000000
+
+Top 10 Item Locations:
+itemLocation
+Dallas, Texas, United States             267
+Hackensack, New Jersey, United States    190
+Brooklyn, New York, United States        111
+Miami, Florida, United States             73
+Edison, New Jersey, United States         61
+Houston, Texas, United States             47
+Detroit, Michigan, United States          47
+Katy, Texas, United States                40
+New York, New York, United States         40
+Warren, Michigan, United States           32
+
+--- Advanced Insights ---
+
+Top 10 Best Selling Brands (by Quantity Sold):
+brand
+Calvin Klein       1456720.0
+Versace            1280770.0
+Davidoff            602890.0
+Azzaro              383050.0
+Burberry            380010.0
+Liz Claiborne       291700.0
+Dolce & Gabbana     285700.0
+Armaf               271200.0
+Kenneth Cole        246360.0
+Paco Rabanne        235060.0
+
+Top 10 Highest Revenue Brands (Estimated):
+brand
+Versace               44623222.8
+Calvin Klein          37670464.8
+Davidoff              16826408.0
+Azzaro                16730786.1
+Burberry              12206436.5
+Dolce & Gabbana       10907573.0
+Paco Rabanne          10718188.3
+Yves Saint Laurent     9957270.9
+Armaf                  9677867.9
+Ralph Lauren           9381438.6
+
+Top 10 Perfume Types:
+type
+Eau de Parfum      847
+Eau de Toilette    629
+Perfume            106
+Eau de Cologne      93
+Fragrances          46
+Eau de Perfume      33
+Eau De Parfum       31
+Parfum              16
+Eau De Toilette     15
+Fragrance Mist      11
+
+Top 10 Title Keywords:
+edp: 591
+edt: 473
+sealed: 374
+s: 306
+fl: 178
+100ml: 160
+brand: 132
+intense: 103
+armani: 100
+4oz: 92
